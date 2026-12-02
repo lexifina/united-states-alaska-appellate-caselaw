@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Alaska
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Alaska, United States, which global-law reads at `united-states/alaska-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Alaska, United States, which global-law reads at `united-states/alaska/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Alaska in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 2,610 decisions from 1980-11-13 to the end of the source (P.2d, P.3d).
